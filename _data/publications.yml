@@ -9,7 +9,7 @@
   title: Functional Observers for Output-Feedback Safety with High-Order Control Barrier Functions
   authors: S. S. Mousavi, P. Mestres, A. D. Ames
   venue: IEEE Control Systems Letters
-  details: submitted
+  details: to appear
   pdf: /assets/publications/Functional_Observers_HOCBF.pdf
 
 - type: journal
@@ -204,7 +204,7 @@
   authors: P. Mestres, A. Marzabal, J. Cortés
   venue: 7th Annual Learning for Dynamics & Control Conference
   details: Ann Arbor, MI, 2025. PMLR 283, 221–232
-  pdf:
+  pdf: /assets/publications/AnytimeSafeRL-L4DC-2025.pdf
 
 - type: conference
   title: Characterization of the Dynamical Properties of Safety Filters for Linear Planar Systems
