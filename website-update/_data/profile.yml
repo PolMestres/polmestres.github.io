@@ -1,0 +1,24 @@
+# Everything the sidebar and header show. Edit here; every page updates.
+name: Pol Mestres
+short_name: Pol Mestres
+position: Postdoctoral Scholar
+affiliation: Caltech
+location: Pasadena, CA
+photo: /assets/photo-pol-2026.jpg
+description: Postdoctoral Scholar at Caltech working on decision-making architectures for autonomous systems with formally certifiable safety.
+
+# Links: leave a value empty to hide that link.
+email: mestres@caltech.edu
+cv: /assets/CV-Dec-2026.pdf       # ← when you upload a new CV, point this at it
+scholar:                          # e.g. https://scholar.google.com/citations?user=XXXXXXX
+github:                           # e.g. https://github.com/polmestres
+
+nav:
+  - title: About
+    url: /
+  - title: Research
+    url: /research/
+  - title: Publications
+    url: /publications/
+  - title: CV
+    url: /cv/
